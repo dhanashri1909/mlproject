@@ -30,6 +30,6 @@ setup(
     author_email='dhanashrikothekar11@gmail.com',
     packages=find_packages(where='src'),
     install_requires=get_requirements('requirements.txt'),
-    package_dir={"": "src"}
+    
 )
 
